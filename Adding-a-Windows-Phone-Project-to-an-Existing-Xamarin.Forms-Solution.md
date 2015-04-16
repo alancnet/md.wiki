@@ -80,11 +80,11 @@ In the _MainPage.xaml.cs_ file, add the following C#.
 
 At this point, we have a funtioning Windows Phone app, leveraging all of the work that we previously did for iOS and Android. The only remaining tasks would be to implement any custom renderers and/or platform specific interfaces, and add the appropriate icons and images.
 
-[1]: http://arteksoftware.com/content/images/2014/Aug/InitialSolutionExplorer.PNG
-[2]: http://arteksoftware.com/content/images/2014/Aug/AddNewProject.PNG
-[3]: http://arteksoftware.com/content/images/2014/Aug/ProjectName.PNG
-[4]: http://arteksoftware.com/content/images/2014/Aug/TargetVersion.PNG
-[5]: http://arteksoftware.com/content/images/2014/Aug/NewSolutionExplorer.PNG
-[6]: http://arteksoftware.com/content/images/2014/Aug/Nuget.PNG
-[7]: http://arteksoftware.com/content/images/2014/Aug/ContentCopyAlways.PNG
-[8]: http://arteksoftware.com/content/images/2014/Aug/AddReference.PNG
+[1]: http://i.imgur.com/7jNqELe.png
+[2]: http://i.imgur.com/L8wxnME.png
+[3]: http://i.imgur.com/Syaxwmd.png
+[4]: http://i.imgur.com/mka2RJD.png
+[5]: http://i.imgur.com/rEguTjz.png
+[6]: http://i.imgur.com/vPdnjLD.png
+[7]: http://i.imgur.com/gfkyf3M.png
+[8]: http://i.imgur.com/fOUY5gr.png
