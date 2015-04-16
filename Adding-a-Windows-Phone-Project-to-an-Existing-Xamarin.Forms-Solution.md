@@ -61,7 +61,27 @@ All we need in the _MainPage.xaml_ file is the following XAML.
 
 > Note : Be sure to change the x:Class attribute to your namespace
 
-In the _MainPage.xaml.cs_ file, add the following C#.
+If your solution uses a **portable project**, replace _MainPage.xaml.cs_ with the following C#.
+
+    using Microsoft.Phone.Controls;
+    using Xamarin.Forms;
+
+    namespace SuperSuccessfulApp.WinPhone
+    {
+        public partial class MainPage : Xamarin.Forms.Platform.WinPhone.FormsApplicationPage
+        {
+            public MainPage()
+            {
+                InitializeComponent();
+
+                Forms.Init();
+                LoadApplication(new SuperSuccessfulApp.App());
+
+            }
+        }
+    }
+
+If your solution uses a **shared project**, in the _MainPage.xaml.cs_ file, add the following C#.
 
     using Microsoft.Phone.Controls;
     using Xamarin.Forms;
