@@ -42,7 +42,11 @@ Now that the project is created, all we need to do is connect the Windows Phone 
 
 ![][7]
 
-Next, we need to add a reference to our shared code project, which will be either a PCL or a Shared Project. This will allow us to access all of the Xamarin.Forms UI that we have already created.
+Next, we need to add a reference to our shared code project, which will be either a PCL or a Shared Project. This will allow us to access all of the Xamarin.Forms UI that we have already created. Make sure the PCL or Shared Project has targeted Windows Phone Silverlight 8.0.
+
+![][9]
+
+![][10]
 
 ![][8]
 
@@ -88,3 +92,5 @@ At this point, we have a funtioning Windows Phone app, leveraging all of the wor
 [6]: http://i.imgur.com/vPdnjLD.png
 [7]: http://i.imgur.com/gfkyf3M.png
 [8]: http://i.imgur.com/fOUY5gr.png
+[9]: http://i.imgur.com/t5lu4zu.png
+[10]: http://i.imgur.com/exc0Ygp.png
